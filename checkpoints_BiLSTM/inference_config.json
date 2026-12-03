@@ -1,0 +1,29 @@
+{
+  "labels": [
+    "anger",
+    "fear",
+    "joy",
+    "sadness",
+    "surprise"
+  ],
+  "max_len": 27,
+  "thresholds": [
+    0.33,
+    0.58,
+    0.19,
+    0.14,
+    0.95
+  ],
+  "threshold_strategy": "per_emotion",
+  "preprocessing": {
+    "lowercase": true,
+    "remove_urls": true,
+    "mention_token": "xxuser",
+    "split_camel_hashtags": true,
+    "max_char_repeat": 2,
+    "keep_punct": "!?"
+  },
+  "pad_token": "<PAD>",
+  "unk_token": "<UNK>",
+  "best_epoch": 26
+}
