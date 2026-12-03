@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "min_freq": 2,
+  "max_vocab_size": 30000,
+  "max_len_percentile": 95,
+  "max_len_bounds": [
+    16,
+    128
+  ],
+  "embed_dim": 128,
+  "hidden_dim": 128,
+  "num_layers": 2,
+  "embed_dropout": 0.2,
+  "dropout": 0.4,
+  "fc_dim": 128,
+  "pooling": "max_mean",
+  "batch_size": 64,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "max_epochs": 30,
+  "grad_clip": 1.0,
+  "scheduler_factor": 0.5,
+  "scheduler_patience": 2,
+  "patience": 6,
+  "min_delta": 0.0001,
+  "train_threshold": 0.5,
+  "use_pos_weight": true,
+  "pos_weight_max": 10.0,
+  "remove_train_eval_overlap": true
+}
