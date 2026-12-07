@@ -1,0 +1,9 @@
+{
+  "model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+  "seed": 42,
+  "epochs_run": 4,
+  "training_minutes": 133.1,
+  "test_micro_f1": 0.7493005036373811,
+  "test_macro_f1": 0.627545482219787,
+  "test_accuracy": 0.5598705501618123
+}
