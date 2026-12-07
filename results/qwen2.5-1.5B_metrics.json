@@ -9,91 +9,96 @@
     "surprise"
   ],
   "thresholds_tuned_on_val": {
-    "anger": 0.5600000000000002,
-    "fear": 0.18000000000000005,
-    "joy": 0.4600000000000001,
-    "sadness": 0.6000000000000002,
-    "surprise": 0.4700000000000001
+    "anger": 0.32000000000000006,
+    "fear": 0.4100000000000001,
+    "joy": 0.28,
+    "sadness": 0.5300000000000001,
+    "surprise": 0.21000000000000002
   },
   "val": {
     "threshold_0.5": {
-      "macro_f1": 0.7105393572426641,
-      "micro_f1": 0.7610903260288616,
-      "jaccard": 0.6985769728331177,
-      "macro_precision": 0.8054998172149022,
-      "macro_recall": 0.6547451479231085,
+      "macro_f1": 0.6509924595932428,
+      "micro_f1": 0.75858310626703,
+      "jaccard": 0.6955584303579129,
+      "macro_precision": 0.8473700196036915,
+      "macro_recall": 0.6055894242522903,
       "per_emotion_f1": {
-        "anger": 0.8106194690265487,
-        "fear": 0.7168141592920354,
-        "joy": 0.8385964912280702,
-        "sadness": 0.6533333333333333,
-        "surprise": 0.5333333333333333
+        "anger": 0.7925925925925926,
+        "fear": 0.7619047619047619,
+        "joy": 0.810126582278481,
+        "sadness": 0.7085201793721974,
+        "surprise": 0.18181818181818182
       }
     },
     "tuned": {
-      "macro_f1": 0.7216275094587317,
-      "micro_f1": 0.772823779193206,
-      "jaccard": 0.7132384648555411,
-      "macro_precision": 0.7914924339032252,
-      "macro_recall": 0.6804217894555417,
+      "macro_f1": 0.6967058840026841,
+      "micro_f1": 0.7822954194544519,
+      "jaccard": 0.7167960327727467,
+      "macro_precision": 0.734765839016145,
+      "macro_recall": 0.6795155267265918,
       "per_emotion_f1": {
-        "anger": 0.8175182481751825,
-        "fear": 0.7426470588235294,
-        "joy": 0.8448275862068966,
-        "sadness": 0.6698113207547169,
-        "surprise": 0.5333333333333333
+        "anger": 0.823728813559322,
+        "fear": 0.7622641509433963,
+        "joy": 0.8445945945945946,
+        "sadness": 0.7139588100686499,
+        "surprise": 0.3389830508474576
       }
     }
   },
   "test": {
     "threshold_0.5": {
-      "macro_f1": 0.6737221147136124,
-      "micro_f1": 0.7653661143773384,
-      "jaccard": 0.7036677454153182,
-      "macro_precision": 0.7927643897653264,
-      "macro_recall": 0.6235741374750731,
+      "macro_f1": 0.6192058107135037,
+      "micro_f1": 0.7494541484716157,
+      "jaccard": 0.6892664509169363,
+      "macro_precision": 0.8335220770856505,
+      "macro_recall": 0.5806460627979615,
       "per_emotion_f1": {
-        "anger": 0.8353344768439108,
-        "fear": 0.6769911504424779,
-        "joy": 0.8401037165082109,
-        "sadness": 0.6666666666666666,
-        "surprise": 0.34951456310679613
+        "anger": 0.8154121863799283,
+        "fear": 0.7065868263473054,
+        "joy": 0.8251121076233184,
+        "sadness": 0.6525323910482921,
+        "surprise": 0.0963855421686747
       }
     },
     "tuned": {
-      "macro_f1": 0.6778251123522521,
-      "micro_f1": 0.7642971672902191,
-      "jaccard": 0.701078748651564,
-      "macro_precision": 0.7799301552646881,
-      "macro_recall": 0.6375450071850731,
+      "macro_f1": 0.6413921234221841,
+      "micro_f1": 0.7512220221250322,
+      "jaccard": 0.6902373247033442,
+      "macro_precision": 0.6768787980027084,
+      "macro_recall": 0.6320648120912293,
       "per_emotion_f1": {
-        "anger": 0.8286713286713286,
-        "fear": 0.7380073800738007,
-        "joy": 0.8374892519346517,
-        "sadness": 0.6354430379746835,
-        "surprise": 0.34951456310679613
+        "anger": 0.813953488372093,
+        "fear": 0.7171903881700554,
+        "joy": 0.8239202657807309,
+        "sadness": 0.6481927710843374,
+        "surprise": 0.2037037037037037
       }
     }
   },
   "training": {
-    "minutes": 43.72,
-    "best_epoch": 2.0,
-    "trainable_params": 18472448,
-    "total_params": 1562194432
+    "minutes": 125.05,
+    "best_epoch": 5.0,
+    "epochs_trained": 7.0,
+    "best_val_loss": 0.2809833586215973,
+    "final_train_loss": 0.7511470031738281,
+    "trainable_params": 4623872,
+    "total_params": 893248000
   },
   "hyperparameters": {
-    "max_len": 128,
-    "epochs_max": 5,
-    "batch_size": 16,
-    "grad_accum": 1,
-    "lr": 0.0002,
+    "max_len": 256,
+    "epochs_max": 15,
+    "batch_size": 8,
+    "grad_accum": 4,
+    "lr": 2e-05,
     "weight_decay": 0.01,
-    "warmup_ratio": 0.05,
+    "warmup_ratio": 0.01,
     "scheduler": "cosine",
-    "lora_r": 16,
-    "lora_alpha": 32,
-    "lora_dropout": 0.05,
-    "use_4bit": false,
+    "optimizer": "adamw_torch",
+    "early_stop_patience": 2,
+    "lora_r": 4,
+    "lora_alpha": 8,
+    "lora_dropout": 0.1,
+    "use_4bit": true,
     "seed": 42
   }
 }
