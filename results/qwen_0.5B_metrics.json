@@ -1,0 +1,45 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "select_by": "f1_macro",
+  "epochs_trained": 6,
+  "best_epoch": 3,
+  "train_loss_at_best": 0.19494674872679363,
+  "val_loss_at_best": 0.33784581637166605,
+  "test_loss": 0.33832366326094443,
+  "val": {
+    "f1_micro": 0.7513061650992685,
+    "f1_macro": 0.7011884627251475,
+    "per_emotion_f1": {
+      "anger": 0.7971274685816876,
+      "fear": 0.7207792207792207,
+      "joy": 0.8243992606284658,
+      "sadness": 0.6636363636363637,
+      "surprise": 0.5
+    }
+  },
+  "test": {
+    "f1_micro": 0.7466171398248872,
+    "f1_macro": 0.6844171557074868,
+    "per_emotion_f1": {
+      "anger": 0.8083623693379791,
+      "fear": 0.7238421955403087,
+      "joy": 0.8148837209302325,
+      "sadness": 0.6343195266272189,
+      "surprise": 0.4406779661016949
+    }
+  },
+  "threshold": 0.5,
+  "hyperparameters": {
+    "max_len": 256,
+    "batch_size": 8,
+    "lr": 0.0002,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.02,
+    "max_epochs": 15,
+    "patience": 3,
+    "lora_r": 4,
+    "lora_alpha": 8,
+    "lora_dropout": 0.05,
+    "seed": 42
+  }
+}
