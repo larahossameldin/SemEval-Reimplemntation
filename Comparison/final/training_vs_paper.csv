@@ -1,0 +1,5 @@
+Model,Paper epochs,Paper train/dev loss,Our epochs run,Our best epoch (by val loss),Our train loss
+DeepSeek-R1-Distill-Llama-8B,5,0.2495 / 0.3181,4,2 (0.2816); epoch 4: 0.2817,n/a (not logged)
+Mistral-7B,3,0.2515 / 0.3455,4,2 (0.2737),0.2941 (epoch 2)
+Qwen2.5-0.5B,3,0.3941 / 0.3614,6,1 (0.3058),0.4649 (epoch 1)
+Qwen2.5-1.5B,8,0.3714 / 0.3571,7,5 (0.2810),n/a (trainer log only)

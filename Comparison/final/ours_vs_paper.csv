@@ -1,0 +1,5 @@
+,Paper test macro-F1,Ours test macro-F1,Δ macro,Paper test micro-F1,Ours test micro-F1,Δ micro,Paper val macro-F1,Ours val macro-F1,Paper val micro-F1,Ours val micro-F1
+DeepSeek-R1-Distill-Llama-8B,0.7441,0.6275,-0.1166,0.7744,0.7493,-0.0251,0.7602,0.6547,0.7723,0.7507
+Mistral-7B,0.7268,0.6334,-0.0934,0.7699,0.7596,-0.0103,0.7305,0.6464,0.7696,0.7619
+Qwen2.5-0.5B,0.684,0.6844,0.0004,0.7224,0.7466,0.0242,0.6975,0.7012,0.7496,0.7513
+Qwen2.5-1.5B,0.6826,0.6192,-0.0634,0.7319,0.7495,0.0176,0.6906,0.651,0.734,0.7586
