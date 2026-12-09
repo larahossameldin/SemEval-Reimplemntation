@@ -1,0 +1,6 @@
+,"Paper test set (BRIGHTER, n=2,767) %","Our test set (SemEval-2018, n=1,545) %"
+anger,11.6,37.0
+fear,55.8,17.7
+joy,24.2,37.2
+sadness,31.8,29.4
+surprise,28.9,5.1

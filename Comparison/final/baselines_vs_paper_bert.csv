@@ -1,0 +1,7 @@
+,val macro-F1,val micro-F1
+mBERT (paper),0.54,0.56
+DeBERTa-v3-large (paper),0.7,0.7
+XLM-RoBERTa-large (paper),0.7,0.71
+"BiLSTM (ours, thr 0.5)",0.6068,0.6587
+Qwen-0.5B (ours),0.7012,0.7513
+DeepSeek-8B (ours),0.6547,0.7507
