@@ -1,6 +1,10 @@
 ---
-base_model: deepseek-ai/DeepSeek-R1-Distill-Llama-8B
+base_model: Qwen/Qwen2.5-1.5B
 library_name: peft
+tags:
+- base_model:adapter:Qwen/Qwen2.5-1.5B
+- lora
+- transformers
 ---
 
 # Model Card for Model ID
@@ -199,4 +203,4 @@ Carbon emissions can be estimated using the [Machine Learning Impact calculator]
 [More Information Needed]
 ### Framework versions
 
-- PEFT 0.15.2
+- PEFT 0.22.0

@@ -1,0 +1,109 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B",
+  "run_name": "qwen2.5-1.5B-arabic",
+  "seed": 42,
+  "emotions": [
+    "anger",
+    "fear",
+    "joy",
+    "sadness",
+    "surprise"
+  ],
+  "thresholds_tuned_on_val": {
+    "anger": 0.34,
+    "fear": 0.15000000000000002,
+    "joy": 0.37000000000000005,
+    "sadness": 0.27,
+    "surprise": 0.19
+  },
+  "val": {
+    "threshold_0.5": {
+      "macro_f1": 0.5543214139066392,
+      "micro_f1": 0.7110778443113772,
+      "jaccard": 0.6361823361823361,
+      "macro_precision": 0.6107016683815567,
+      "macro_recall": 0.5164643676583679,
+      "per_emotion_f1": {
+        "anger": 0.7551487414187643,
+        "fear": 0.5526315789473685,
+        "joy": 0.7727272727272727,
+        "sadness": 0.6910994764397905,
+        "surprise": 0.0
+      },
+      "macro_f1_without_surprise": 0.692901767383299
+    },
+    "tuned": {
+      "macro_f1": 0.605034522672532,
+      "micro_f1": 0.7311827956989247,
+      "jaccard": 0.648148148148148,
+      "macro_precision": 0.626323469557006,
+      "macro_recall": 0.6645318813999782,
+      "per_emotion_f1": {
+        "anger": 0.7711864406779662,
+        "fear": 0.5901639344262295,
+        "joy": 0.8043478260869565,
+        "sadness": 0.7261410788381742,
+        "surprise": 0.13333333333333333
+      },
+      "macro_f1_without_surprise": 0.7229598200073316
+    }
+  },
+  "test": {
+    "threshold_0.5": {
+      "macro_f1": 0.5617096422694032,
+      "micro_f1": 0.710370161062447,
+      "jaccard": 0.6342226613965745,
+      "macro_precision": 0.6353385951472268,
+      "macro_recall": 0.516822963843343,
+      "per_emotion_f1": {
+        "anger": 0.7440758293838863,
+        "fear": 0.5752212389380531,
+        "joy": 0.7934336525307798,
+        "sadness": 0.6958174904942965,
+        "surprise": 0.0
+      },
+      "macro_f1_without_surprise": 0.702137052836754
+    },
+    "tuned": {
+      "macro_f1": 0.5833446660268649,
+      "micro_f1": 0.7255791736326725,
+      "jaccard": 0.6457729468599034,
+      "macro_precision": 0.540620212290609,
+      "macro_recall": 0.6400266883308875,
+      "per_emotion_f1": {
+        "anger": 0.7569141193595342,
+        "fear": 0.6406926406926406,
+        "joy": 0.804177545691906,
+        "sadness": 0.7149390243902439,
+        "surprise": 0.0
+      },
+      "macro_f1_without_surprise": 0.7291808325335811
+    }
+  },
+  "training": {
+    "minutes": 90.08,
+    "best_epoch": 6.0,
+    "epochs_trained": 8.0,
+    "best_val_loss": 0.3240116238594055,
+    "train_loss_same_way_as_val": 0.20598427951335907,
+    "trainable_params": 4623872,
+    "total_params": 893248000
+  },
+  "hyperparameters": {
+    "max_len": 256,
+    "epochs_max": 15,
+    "batch_size": 32,
+    "grad_accum": 1,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.01,
+    "scheduler": "cosine",
+    "optimizer": "adamw_torch",
+    "early_stop_patience": 2,
+    "lora_r": 4,
+    "lora_alpha": 8,
+    "lora_dropout": 0.1,
+    "use_4bit": true,
+    "seed": 42
+  }
+}
