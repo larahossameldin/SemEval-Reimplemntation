@@ -22,7 +22,7 @@ We re-implement only the **LLM fine-tuning part (Section 3.3)** and fine-tune th
 
 | Dataset | Language | Role | Source |
 |---|---|---|---|
-| SemEval-2018 Task 1 (E-c) | English tweets | Main new dataset | _link_ |
+| SemEval-2018 Task 1 (E-c) | English tweets | Main new dataset |[ _link_](https://huggingface.co/datasets/SemEvalWorkshop/sem_eval_2018_task_1) |
 | SemEval-2018 Task 1 (E-c) | Arabic tweets | Bonus dataset | https://saifmohammad.com/WebDocs/AIT-2018/AIT2018-DATA/SemEval2018-Task1-all-data.zip |
 
 Both originally have 11 emotion labels. We keep the same 5 emotions as the paper.
@@ -30,7 +30,7 @@ The processed files are in `data/processed/` (English) and `data/processed_arabi
 
 | | Train | Val | Test |
 |---|---|---|---|
-| English | _fill in_ | _fill in_ | _fill in_ |
+| English | 5,405  | 773  | 1,545 |
 | Arabic | 2,278 | 585 | 1,518 |
 
 Split method: _describe (English: how you split; Arabic: the official train/dev/test)_. All random seeds are fixed (seed 42).
