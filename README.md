@@ -83,11 +83,11 @@ Test set, macro-F1 (the paper's main metric) and micro-F1. "Threshold 0.5" is th
 | Paper: Qwen2.5-1.5B | BRIGHTER English | 0.6826 | 0.7319 | not reported |
 | Paper: Mistral-7B | BRIGHTER English | 0.7268 | 0.7699 | not reported |
 | Paper: DeepSeek-R1-Distill-Llama-8B | BRIGHTER English | 0.7441 | 0.7744 | not reported |
-| Ours: Qwen2.5-0.5B | SemEval-2018 English | _ _ | _ _ | _ _ |
-| Ours: Qwen2.5-1.5B | SemEval-2018 English | _ _ | _ _ | _ _ |
-| Ours: Mistral-7B | SemEval-2018 English | _ _ | _ _ | _ _ |
-| Ours: DeepSeek-R1-Distill-Llama-8B | SemEval-2018 English | _ _ | _ _ | _ _ |
-| Ours: BiLSTM baseline | SemEval-2018 English | _ _ | _ _ | _ _ |
+| Ours: Qwen2.5-0.5B | SemEval-2018 English | 0.6844 | 0.7466 | _ _ |
+| Ours: Qwen2.5-1.5B | SemEval-2018 English | 0.6192 | 0.7495 | _ _ |
+| Ours: Mistral-7B | SemEval-2018 English | 0.6334  | 0.7596  | _ _ |
+| Ours: DeepSeek-R1-Distill-Llama-8B | SemEval-2018 English | 0.6275 | 0.7493 | _ _ |
+| Ours: BiLSTM baseline | SemEval-2018 English | 0.5927  | 0.6493 | _ _ |
 | Bonus: Qwen2.5-1.5B | SemEval-2018 Arabic | _ _ | _ _ | _ _ |
 | Bonus: BiLSTM baseline | SemEval-2018 Arabic | _ _ | _ _ | _ _ |
 
